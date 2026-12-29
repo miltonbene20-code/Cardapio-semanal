@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cardápio Semanal para Bebés (6 a 24 meses) — 97 MT</title>
+  <title>Cardápio Semanal para Bebés (6 a 24 meses) — 127 MT</title>
   <meta name="description" content="Cardápio Semanal para Bebés de 6 a 24 meses com ingredientes simples e baratos do mercado moçambicano. Zero sal e pronto em 10 segundos no telemóvel.">
 
   <!-- Meta Pixel Code -->
@@ -26,7 +26,6 @@
   <!-- End Meta Pixel Code -->
 
   <style>
-    /* RESET E VARIÁVEIS DE COR */
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
@@ -60,11 +59,10 @@
       background-color: var(--bg-page);
       color: var(--text-main);
       line-height: 1.55;
-      padding-top: 68px; /* espaço seguro para barra fixa em telemóveis estreitos */
+      padding-top: 68px;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* BARRA DE URGÊNCIA FIXA */
     .top-bar {
       position: fixed;
       top: 0;
@@ -81,7 +79,6 @@
       line-height: 1.28;
     }
 
-    /* CONTAINER PRINCIPAL */
     .container {
       width: 100%;
       max-width: 600px;
@@ -93,7 +90,6 @@
       padding: 32px 0;
     }
 
-    /* TIPOGRAFIA */
     h1 {
       font-size: 1.6rem;
       line-height: 1.22;
@@ -130,7 +126,6 @@
       color: var(--green-leaf);
     }
 
-    /* BADGE */
     .badge {
       display: inline-block;
       background: var(--orange-soft);
@@ -144,7 +139,6 @@
       letter-spacing: 0.03em;
     }
 
-    /* DOBRA 1 — HERO */
     .hero {
       padding-top: 22px;
       padding-bottom: 28px;
@@ -168,7 +162,6 @@
       background: #000000;
     }
 
-    /* BOTÃO CTA PRINCIPAL COM ANIMAÇÃO DE PULSO */
     .btn-cta {
       display: block;
       width: 100%;
@@ -197,7 +190,6 @@
       100% { box-shadow: 0 6px 0 var(--green-cta-dark), 0 0 0 0 rgba(22, 163, 74, 0); }
     }
 
-    /* SELOS DE PAGAMENTO */
     .trust-strip {
       display: flex;
       flex-wrap: wrap;
@@ -227,448 +219,4 @@
     .mini-note {
       font-size: 0.8rem;
       color: var(--text-muted);
-      margin-top: 10px;
-    }
-
-    /* BLOCO 2 — CARDS DO QUE RECEBE */
-    .benefits-section {
-      background: #FFFFFF;
-      border-top: 1px solid var(--border-light);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .cards-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    .card {
-      background: var(--bg-page);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius);
-      padding: 18px;
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-      box-shadow: var(--shadow);
-    }
-
-    .card-icon {
-      width: 44px;
-      height: 44px;
-      min-width: 44px;
-      border-radius: 12px;
-      background: var(--bg-soft);
-      color: var(--green-leaf);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.35rem;
-    }
-
-    .card h3 {
-      font-size: 1.02rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 4px;
-    }
-
-    .card p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      line-height: 1.45;
-    }
-
-    /* PROVA SOCIAL */
-    .proof-section {
-      background: var(--bg-page);
-      text-align: center;
-    }
-
-    .proof-card {
-      background: #FFFFFF;
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius);
-      padding: 12px;
-      box-shadow: var(--shadow);
-      max-width: 440px;
-      margin: 0 auto;
-    }
-
-    .proof-card img {
-      width: 100%;
-      height: auto;
-      display: block;
-      border-radius: 10px;
-    }
-
-    .proof-caption {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-top: 10px;
-      font-weight: 600;
-    }
-
-    /* BLOCO 3 — FAQ CURTO */
-    .faq-section {
-      background: #FFFFFF;
-      border-top: 1px solid var(--border-light);
-    }
-
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .faq-item {
-      background: var(--bg-page);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius);
-      padding: 16px 18px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
-    }
-
-    .faq-item h3 {
-      font-size: 0.98rem;
-      font-weight: 800;
-      color: var(--green-leaf);
-      margin-bottom: 6px;
-    }
-
-    .faq-item p {
-      font-size: 0.92rem;
-      color: var(--text-main);
-      line-height: 1.48;
-    }
-
-    /* BLOCO 4 — OFERTA FINAL */
-    .offer-section {
-      background: var(--bg-soft);
-      border-top: 2px solid #D1E7D3;
-      padding-bottom: 44px;
-    }
-
-    .offer-box {
-      background: #FFFFFF;
-      border: 2px solid var(--green-cta);
-      border-radius: 18px;
-      padding: 24px 18px;
-      text-align: center;
-      box-shadow: 0 12px 30px rgba(22, 163, 74, 0.12);
-    }
-
-    .price-old {
-      font-size: 1.05rem;
-      color: var(--text-muted);
-      margin-bottom: 2px;
-    }
-
-    .price-old s {
-      color: var(--red-alert);
-      font-weight: 700;
-    }
-
-    .price-now {
-      font-size: 2.8rem;
-      font-weight: 900;
-      color: var(--green-leaf);
-      line-height: 1.05;
-      margin-bottom: 4px;
-    }
-
-    .price-sub {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }
-
-    .urgency-note {
-      background: #FEF2F2;
-      border: 1px solid #FECACA;
-      color: #991B1B;
-      font-size: 0.88rem;
-      font-weight: 700;
-      padding: 12px;
-      border-radius: 10px;
-      margin-bottom: 16px;
-      line-height: 1.4;
-    }
-
-    .closing-copy {
-      font-size: 0.95rem;
-      color: var(--text-main);
-      font-weight: 600;
-      margin-bottom: 18px;
-      line-height: 1.48;
-    }
-
-    /* SELO DE GARANTIA */
-    .guarantee-box {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      background: #FFFDF9;
-      border: 1px dashed var(--green-leaf);
-      border-radius: 12px;
-      padding: 14px;
-      margin-top: 18px;
-      text-align: left;
-    }
-
-    .guarantee-badge {
-      width: 56px;
-      height: 56px;
-      min-width: 56px;
-      border-radius: 50%;
-      background: var(--green-leaf);
-      color: #FFFFFF;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      line-height: 1;
-      text-align: center;
-    }
-
-    .guarantee-badge span {
-      font-size: 1.15rem;
-    }
-
-    .guarantee-badge small {
-      font-size: 0.58rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .guarantee-box p {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      line-height: 1.4;
-    }
-
-    .guarantee-box strong {
-      color: var(--text-main);
-      display: block;
-      margin-bottom: 2px;
-    }
-
-    /* FOOTER */
-    footer {
-      text-align: center;
-      padding: 20px 16px;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      background: #FFFFFF;
-      border-top: 1px solid var(--border-light);
-    }
-
-    @media (min-width: 600px) {
-      body { padding-top: 52px; }
-      h1 { font-size: 1.95rem; }
-      .cards-grid { grid-template-columns: 1fr 1fr; }
-      .hero { padding-top: 32px; }
-    }
-  </style>
-</head>
-<body>
-
-  <!-- BARRA DE URGÊNCIA FIXA NO TOPO -->
-  <div class="top-bar">
-    ⚠️ Condição de lançamento: apenas para as primeiras 50 mães desta semana. Assim que completar o lote, o valor volta automaticamente para 250 MT.
-  </div>
-
-  <!-- DOBRA 1: ACIMA DA DOBRA -->
-  <header class="hero">
-    <div class="container">
-      <span class="badge">🍽️ Especial para Mães em Moçambique</span>
-      <h1>Cardápio Semanal para Bebés (6 a 24 meses) — O Que Dar no Café, Almoço e Jantar Sem Pensar por Apenas <span class="highlight-price">97 MT</span>.</h1>
-      
-      <p class="subtitle">
-        Chega de dar "branco total" ou repetir sempre a mesma papa. Tenha as refeições prontas no telemóvel com ingredientes baratos do nosso mercado, <strong>zero sal</strong> e separadas por idade para escolher em <strong>10 segundos</strong>.
-      </p>
-
-      <p class="video-hint">👇 Assista ao vídeo rápido antes de continuar:</p>
-
-      <!-- PLAYER DE VÍDEO -->
-      <div class="video-wrapper">
-        <pitchy-player id="vid-vsl_1798560194586" data-vertical="false" data-poster="https://scripts.cloudvturb.site/videos/vsl_1798560194586/poster.jpg" style="display: block; margin: 0 auto; width: 100%;">
-          <div class="cvt-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;">
-            <img class="thumbnail-image" src="https://scripts.cloudvturb.site/videos/vsl_1798560194586/poster.jpg" alt="Vídeo de apresentação do Cardápio Semanal para Bebés" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block; z-index: 1;">
-          </div>
-        </pitchy-player>
-        <script type="text/javascript">
-          var s=document.createElement("script");
-          s.src="https://scripts.cloudvturb.site/v1/p/vsl_1798560194586.js";
-          s.async=!0;
-          document.head.appendChild(s);
-        </script>
-      </div>
-
-      <!-- BOTÃO PRINCIPAL -->
-      <a href="https://pay.tutora.co.mz/a955edd5b1d94b0e90402a7955373e29" class="btn-cta checkout-btn">QUERO O MEU CARDÁPIO POR 97 MT</a>
-
-      <!-- SELOS DE PAGAMENTO E ENVIO -->
-      <div class="trust-strip">
-        <span class="trust-pill"><span class="dot-mpesa"></span> M-Pesa</span>
-        <span class="trust-pill"><span class="dot-emola"></span> e-Mola</span>
-        <span class="trust-pill"><span class="dot-card"></span> Cartão</span>
-        <span class="trust-pill">⚡ Acesso Imediato</span>
-      </div>
-      <p class="mini-note">Pagamento único de 97 MT • PDF leve para abrir no telemóvel mesmo sem internet.</p>
-    </div>
-  </header>
-
-  <!-- BLOCO 2: O QUE VOCÊ RECEBE -->
-  <section class="benefits-section">
-    <div class="container">
-      <h2>Tudo o que você recebe hoje no telemóvel</h2>
-      <p class="section-lead">Feito para poupar o seu tempo na cozinha e o seu dinheiro nas papas industrializadas.</p>
-
-      <div class="cards-grid">
-        <div class="card">
-          <div class="card-icon">📅</div>
-          <div>
-            <h3>Refeições Definidas (Dia 1 ao 30)</h3>
-            <p>Café da manhã, almoço, lanche e jantar definidos com abóbora, batata-doce, banana, ovo, peixe, frango, feijão e mandioca.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">👶</div>
-          <div>
-            <h3>Divisão Clara por Idade</h3>
-            <p>Orientações e texturas certas para <strong>6–8 meses</strong>, <strong>9–11 meses</strong> e <strong>12–24 meses</strong>, com zero sal para proteger o bebé.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">⏱️</div>
-          <div>
-            <h3>Escolha em 10 Segundos</h3>
-            <p>Abra no telemóvel antes de cozinhar e veja na hora o que preparar — sem perder tempo a pensar nem inventar receitas difíceis.</p>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">💰</div>
-          <div>
-            <h3>Económico e 100% Local</h3>
-            <p>Ingredientes baratos que você encontra facilmente no mercado ou barraca, gastando muito menos do que em papas de lata.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROVA SOCIAL -->
-  <section class="proof-section">
-    <div class="container">
-      <h2>Quem já usa, aprova</h2>
-      <p class="section-lead">Veja como fica mais fácil na hora de alimentar o bebé.</p>
-      <div class="proof-card">
-        <img src="https://i.ibb.co/yrMgcxp/Minha-Cliente-Beb-Saboreando-Papinha.png" alt="Bebé de cliente saboreando a papinha" referrerpolicy="no-referrer" loading="eager">
-        <p class="proof-caption">💚 Refeição simples, natural e feita com ingredientes do nosso mercado.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- BLOCO 3: QUEBRA DE OBJEÇÕES (FAQ CURTO) -->
-  <section class="faq-section">
-    <div class="container">
-      <h2>Dúvidas Frequentes</h2>
-      <p class="section-lead">Respostas rápidas e diretas antes de você garantir o seu acesso.</p>
-
-      <div class="faq-list">
-        <div class="faq-item">
-          <h3>Serve para o meu bebé que tem apenas 6 meses?</h3>
-          <p>Sim! O cardápio é separado por faixas etárias (6–8m, 9–11m e 12–24m) e indica a textura correta para quem está a começar a introdução alimentar, sempre sem sal e sem açúcar.</p>
-        </div>
-
-        <div class="faq-item">
-          <h3>Os ingredientes são caros ou difíceis de achar?</h3>
-          <p>Não. Tudo foi pensado para a realidade de Moçambique: batata-doce, abóbora, banana, mandioca, ovo, frango, peixe e feijão — muito mais barato do que comprar papas de lata toda semana.</p>
-        </div>
-
-        <div class="faq-item">
-          <h3>Como vou receber o cardápio?</h3>
-          <p>Assim que o pagamento de 97 MT for confirmado via M-Pesa, e-Mola ou Cartão, você recebe na hora o link para baixar o PDF leve direto no seu telemóvel e consultar mesmo offline.</p>
-        </div>
-
-        <div class="faq-item">
-          <h3>Vou ter de pagar mensalidade?</h3>
-          <p>Não! É pagamento único de apenas 97 MT. Você paga uma vez hoje e o cardápio fica consigo para sempre.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BLOCO 4: OFERTA FINAL + URGÊNCIA + GARANTIA -->
-  <section class="offer-section">
-    <div class="container">
-      <div class="offer-box">
-        <span class="badge">🔥 Últimas Vagas do Lote Promocional</span>
-        <h2>Garanta o seu Cardápio Agora</h2>
-
-        <p class="price-old">De <s>250 MT</s> por apenas</p>
-        <div class="price-now">97 MT</div>
-        <p class="price-sub">Pagamento único • Acesso vitalício no telemóvel</p>
-
-        <div class="urgency-note">
-          ⚠️ Condição de lançamento: apenas para as primeiras 50 mães desta semana. Assim que completar o lote, o valor volta automaticamente para 250 MT.
-        </div>
-
-        <p class="closing-copy">
-          A próxima refeição do teu bebé já é daqui a pouco. Garante o teu cardápio agora por 97 MT e já sabe exatamente o que preparar hoje à noite e amanhã cedo.
-        </p>
-
-        <a href="https://pay.tutora.co.mz/a955edd5b1d94b0e90402a7955373e29" class="btn-cta checkout-btn">SIM! QUERO GARANTIR OS 97 MT AGORA</a>
-
-        <div class="trust-strip">
-          <span class="trust-pill"><span class="dot-mpesa"></span> M-Pesa</span>
-          <span class="trust-pill"><span class="dot-emola"></span> e-Mola</span>
-          <span class="trust-pill"><span class="dot-card"></span> Cartão</span>
-        </div>
-
-        <!-- GARANTIA DE 7 DIAS -->
-        <div class="guarantee-box">
-          <div class="guarantee-badge">
-            <span>7</span>
-            <small>Dias</small>
-          </div>
-          <p>
-            <strong>Garantia Incondicional de 7 Dias</strong>
-            Veja o cardápio no seu telemóvel sem risco. Se achar que não facilitou o seu dia a dia com o bebé, devolvemos 100% dos seus 97 MT.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="container">
-      <p>© 2026 Cardápio Semanal para Bebés. Todos os direitos reservados.</p>
-      <p style="margin-top: 4px;">Este material tem caráter educativo e não substitui o acompanhamento do pediatra.</p>
-    </div>
-  </footer>
-
-  <!-- Evento InitiateCheckout ao clicar em qualquer botão de compra -->
-  <script>
-    document.querySelectorAll('.checkout-btn').forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        if (typeof fbq === 'function') {
-          fbq('track', 'InitiateCheckout', {
-            value: 97.00,
-            currency: 'MZN',
-            content_name: 'Cardápio Semanal para Bebés (6 a 24 meses)'
-          });
-        }
-      });
-    });
-  </script>
-
-</body>
-</html>
+      margin-top: 10
